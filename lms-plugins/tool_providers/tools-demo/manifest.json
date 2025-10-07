@@ -1,0 +1,8 @@
+{
+  "type": "plugin",
+  "runner": "ecmascript",
+  "owner": "alex",
+  "name": "tools-demo",
+  "description": "A plugin",
+  "revision": 4
+}
