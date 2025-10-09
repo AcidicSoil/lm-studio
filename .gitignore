@@ -28,3 +28,11 @@ node_modules/
 tasks.json
 tasks/
 codefetch/
+
+AGENTS.md
+GEMINI.md
+
+.clinerules/
+.cursor/
+.gemini/
+.taskmaster/
